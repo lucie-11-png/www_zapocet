@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+
+<head>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>KapustHam | Rezervace</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <nav>
+
+        <div class="logo">
+
+            <img src="obrazky/logo.png"
+                 alt="Logo KapustHam"
+                 class="logo_obrazek">
+
+            <span>KapustHam</span>
+
+        </div>
+
+        <ul>
+
+            <li><a href="index.html">Domù</a></li>
+
+            <li><a href="kapustnaci.html">Kapustòáci</a></li>
+
+            <li><a href="rezervace.html">Rezervace</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+
+    </nav>
+
+</header>
+
+<main>
+
+    <section id="uvod">
+    <img src="obrazky/lajna.jpg"
+                 alt="Kapustòáci"
+                 class="uvodni_obrazek">
+        <h1>Rezervace krmení</h1>
+
+            <p>Nevíte jakého kapustòáka si vybrat? </p>
+        <a href="kapustnaci.html" class="tlacitko">Naši kaputòáci</a>
+
+    </section>
+
+    <form action="potvrzeni.html">
+
+        <section id="vyber_kapustnaka">
+
+            <h2>Výbìr kapustòáka</h2>
+
+            <select required>
+
+                <option value="">Vyberte kapustòáka</option>
+
+                <option>Karel</option>
+
+                <option>Kvìtulilinka</option>
+
+                <option>Genesis Owusu</option>
+
+                <option>Kendrick Lamar</option>
+
+                <option>Rikki</option>
+
+                <option>Džus wrld</option>
+
+            </select>
+
+        </section>
+
+        <section id="vyber_terminu">
+
+            <h2>Výbìr termínu</h2>
+
+            <input type="date" required>
+
+        </section>
+
+        <section id="udaje">
+
+            <h2>Údaje</h2>
+
+            <label>Jméno a pøíjmení</label>
+            <input type="text" required>
+
+            <label>E-mail</label>
+            <input type="email" required>
+
+            <label>Telefon</label>
+            <input type="tel" required>
+
+        </section>
+
+        <section id="zpusob_platby">
+
+            <h2>Zpùsob platby</h2>
+
+            <label>
+                <input type="radio"
+                       name="platba"
+                       checked>
+
+                Platba kartou
+            </label>
+
+            <label>
+                <input type="radio"
+                       name="platba">
+
+                Bankovní pøevod
+            </label>
+
+            <label>
+                <input type="radio"
+                       name="platba">
+
+                Google Pay
+            </label>
+
+            <label>
+                <input type="radio"
+                       name="platba">
+
+                Apple Pay
+            </label>
+
+        </section>
+
+        <section id="souhlas">
+
+            <label>
+
+                <input type="checkbox" required>
+
+                Souhlasím s
+                <span class="podminky">
+                    obchodními podmínkami
+                </span>
+
+            </label>
+
+        </section>
+
+        <section id="odeslani">
+
+            <button type="submit">
+                Zaplatit a dokonèit rezervaci
+            </button>
+
+        </section>
+
+    </form>
+
+</main>
+
+<footer>
+
+    <section id="kontakt">
+
+        <div>
+
+            <h2>Kde nás najdete</h2>
+
+            <p>KapustHam Záchranná stanice</p>
+            <p>Moøská 15</p>
+            <p>123 45 Oceánov</p>
+
+        </div>
+
+        <div>
+
+            <h2>Kontakty</h2>
+
+            <p>+420 777 123 456</p>
+            <p>info.kapustham@seznam.cz</p>
+
+        </div>
+
+        <div>
+
+            <h2>Komentáø</h2>
+
+            <form>
+
+                <textarea></textarea>
+
+                <button type="submit">
+                    Odeslat
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+</footer>
+
+</body>
+
+</html>
